@@ -1,36 +1,36 @@
 {
   "index": {
     "schema_version": 2,
-    "sequence": 1797444215,
-    "issued_at": "2026-12-16T18:03:35Z",
-    "policy_sha256": "9185d52002ab4d3131ba5a98506506e4f4456689a6cf64db1a4bf0e14208f8b8",
+    "sequence": 1797444364,
+    "issued_at": "2026-12-16T18:06:04Z",
+    "policy_sha256": "5c5f26e47dfadeb61f07b6358249daf49e68c56c4111a98683ddd0d1b0e80757",
     "entries": [
       {
         "plugin_id": "sample-skin",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "sdk_floor": "0.7.1",
         "sdk_ceiling": "0.7.1",
-        "artifact_sha256": "c93ef462841d1d92258c7791e423f2854390849aa5d33f5167f97330c3b9d747",
-        "delivery_ref": "sample-skin-0.1.0.bfp",
+        "artifact_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+        "delivery_ref": "sample-skin-0.1.1.bfp",
         "legal": {
           "license_expression": "AGPL-3.0-only",
           "notices": [
             {
               "path": "LICENSE",
-              "sha256": "c93ef462841d1d92258c7791e423f2854390849aa5d33f5167f97330c3b9d747"
+              "sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224"
             }
           ],
           "source_repository": "https://beamfall.github.io/plugin-registry/source/sample-skin",
-          "source_commit": "c93ef462841d1d92258c7791e423f2854390849a",
-          "source_sha256": "c93ef462841d1d92258c7791e423f2854390849aa5d33f5167f97330c3b9d747",
-          "provenance_sha256": "c93ef462841d1d92258c7791e423f2854390849aa5d33f5167f97330c3b9d747",
+          "source_commit": "97a489c96baf11eeba8b3af50b9fe374dc87ca47",
+          "source_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+          "provenance_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
           "rights_attestation": {
             "reviewer_key_id": "reviewer-1",
             "reviewer_identity": "Repository Maintainer",
-            "reviewed_at": "2026-12-16T18:03:35Z",
+            "reviewed_at": "2026-12-16T18:06:04Z",
             "disposition": "approved",
-            "sha256": "d326611ebb4a9087f6606796cc2de53062ac2d7a1c2659470d564fb6a7aea72e",
-            "signature": "4p_sKtZQ8pCoiSaJGYufq-UA7V1bRT1AWgxokOdcyki9sN2UgIE-TNljUe82GRvoIHW0ZcYSCxziYoEJBw-rCg"
+            "sha256": "fffd95168c6da038f29e71a01b17f9f50a7ca5ccb7395f2466139fc3ca7f8eb8",
+            "signature": "V_X0a0HUv7PJ2mXWPJdcQGdPHb_L2NFoWfnXlOBk-P8QwNBl15PgMXUU0taOEA1zLfcuBdFiAGNWp2jLNNXVCA"
           }
         }
       }
@@ -39,7 +39,7 @@
   "policy": {
     "policy": {
       "policy_id": "REPO-POLICY-1",
-      "issued_at": "2026-12-16T18:03:35Z",
+      "issued_at": "2026-12-16T18:06:04Z",
       "licenses": [
         {
           "expression": "AGPL-3.0-only",
@@ -56,8 +56,8 @@
       "attestation_max_age_days": 365
     },
     "registry_key_id": "pages-sample",
-    "signature": "waphXHgtcbuPWqhEPLgVP-6Lja9Hl6i5qzGNe31_SS6Op7bfWvPLYPGWLDHV1ru6oR0zFrPtjEfWHbdZAUA9Ag"
+    "signature": "ca2b6Nh7_mitOVaNNbRHFqWNoBa5UumXriQNQTlV3UdXxH-oq2ly5WWPtnMijXVuEs5P0FROt7rYINy-uw4gBw"
   },
   "registry_key_id": "pages-sample",
-  "signature": "WhwF8uZtyZmbprlB5Du_AYORLEbjqLwrvTsvAtiek8LODRBMfPcydy3PZfF6IcyY6VQp0lN8I2E__si9dLI7AA"
+  "signature": "4tp3l8k85pwSEY0ETAiFwDDUL56HZmY_-5Iuu-Z3G25696QCBniRl2GyR_VAbqYSXmKNGIjE9otMpOFTcXeVDQ"
 }

@@ -1,6 +1,6 @@
 {
   "ID": "sample-skin",
-  "Version": "0.1.0",
+  "Version": "0.1.1",
   "SDKFloor": "0.7.1",
   "SDKCeiling": "0.7.1",
   "DisplayName": "Sample Skin",

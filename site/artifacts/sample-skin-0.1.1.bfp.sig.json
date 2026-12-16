@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "sample-skin",
+      "version": "0.1.1",
+      "artifact_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+      "author_key_id": "pages-sample",
+      "issued_at": "2026-12-16T18:06:04Z"
+    },
+    "author_signature": "eog7GMOGTVU52G1BbgpQqtpzOEx4NnBUwkrtfS1dfIxBWAfgLcA9NAZuGMrUN7KfoFWXscTdtLmy3mvlsO9TBg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "pages-sample",
+  "registry_countersignature": "Vu7OdGUrZyMIxXdDRTCGWN4m49tmM-OjPu0q_gJTPYxa9a7Q2y5u9m5uN6MNtMCvMmrS0_lthhjiSTw1xlguAg"
+}
