@@ -1,0 +1,63 @@
+{
+  "index": {
+    "schema_version": 2,
+    "sequence": 1797444364,
+    "issued_at": "2026-12-16T18:06:04Z",
+    "policy_sha256": "5c5f26e47dfadeb61f07b6358249daf49e68c56c4111a98683ddd0d1b0e80757",
+    "entries": [
+      {
+        "plugin_id": "sample-skin",
+        "version": "0.1.1",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+        "delivery_ref": "sample-skin-0.1.1.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224"
+            }
+          ],
+          "source_repository": "https://beamfall.github.io/plugin-registry/source/sample-skin",
+          "source_commit": "97a489c96baf11eeba8b3af50b9fe374dc87ca47",
+          "source_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+          "provenance_sha256": "97a489c96baf11eeba8b3af50b9fe374dc87ca4776f02b0e8457d5a112a2c224",
+          "rights_attestation": {
+            "reviewer_key_id": "reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-16T18:06:04Z",
+            "disposition": "approved",
+            "sha256": "fffd95168c6da038f29e71a01b17f9f50a7ca5ccb7395f2466139fc3ca7f8eb8",
+            "signature": "V_X0a0HUv7PJ2mXWPJdcQGdPHb_L2NFoWfnXlOBk-P8QwNBl15PgMXUU0taOEA1zLfcuBdFiAGNWp2jLNNXVCA"
+          }
+        }
+      }
+    ]
+  },
+  "policy": {
+    "policy": {
+      "policy_id": "REPO-POLICY-1",
+      "issued_at": "2026-12-16T18:06:04Z",
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-only",
+          "source_offer_required": false
+        }
+      ],
+      "reviewers": [
+        {
+          "key_id": "reviewer-1",
+          "identity": "Repository Maintainer",
+          "public_key": "v1oriUo2nNQDx3B4Tfm64qJZKeJtnlfGKsQfTP5Nvnk"
+        }
+      ],
+      "attestation_max_age_days": 365
+    },
+    "registry_key_id": "pages-sample",
+    "signature": "ca2b6Nh7_mitOVaNNbRHFqWNoBa5UumXriQNQTlV3UdXxH-oq2ly5WWPtnMijXVuEs5P0FROt7rYINy-uw4gBw"
+  },
+  "registry_key_id": "pages-sample",
+  "signature": "4tp3l8k85pwSEY0ETAiFwDDUL56HZmY_-5Iuu-Z3G25696QCBniRl2GyR_VAbqYSXmKNGIjE9otMpOFTcXeVDQ"
+}

@@ -1,9 +1,9 @@
 {
   "keys": [
     {
-      "key_id": "pages-sample",
+      "key_id": "beamfall-registry-1",
       "algorithm": "Ed25519",
-      "public_key": "v1oriUo2nNQDx3B4Tfm64qJZKeJtnlfGKsQfTP5Nvnk"
+      "public_key": "X1lME1aHoomWxn-JvBypnR3H7y2qcr5OJVKw7wtMbN4"
     }
   ]
 }
