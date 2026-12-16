@@ -16,7 +16,7 @@ assert.deepEqual(roots,{
   registries:{[registryID]:{publicKey:registry,checksVersions:['1']}},
   firstPartyAuthorKeyIDs:[authorID]
 })
-assert.deepEqual(readdirSync('site').sort(),['catalog-index.v2.json','index.html','keys.json','revocations.json','sample','trust-roots.json'])
+assert.deepEqual(readdirSync('site').filter(name=>name!=='artifacts').sort(),['catalog-index.v2.json','index.html','keys.json','revocations.json','sample','trust-roots.json'])
 
 function canonical(payload) {
   return JSON.stringify(payload, (_, v) =>
@@ -34,6 +34,10 @@ function checkRegistry(dir, registry_key_id, x, reviewerKey) {
   signed(x,{index:catalog.index,registry_key_id},catalog.signature)
   signed(x,{policy:catalog.policy.policy,registry_key_id},catalog.policy.signature)
   signed(x,{list:revocations.list,registry_key_id},revocations.signature)
+  const revoked = revocations.list.revoked_key_ids
+  assert(Array.isArray(revoked) && !revoked.includes(registry_key_id),'revoked registry')
+  for (const r of catalog.policy.policy.reviewers) assert(!revoked.includes(r.key_id),'revoked reviewer')
+  if (catalog.index.entries.length) assert(!revoked.includes(x===sample?'pages-sample':authorID),'revoked author')
   assert.equal(catalog.index.schema_version,2)
   assert(catalog.index.sequence > 0 && revocations.list.version > 0)
   assert.equal(createHash('sha256').update(canonical(catalog.policy.policy)).digest('hex'),catalog.index.policy_sha256)
@@ -42,24 +46,37 @@ function checkRegistry(dir, registry_key_id, x, reviewerKey) {
   return catalog.index.entries
 }
 
-// The first official plugin requires a reviewed publication change.
-assert.deepEqual(checkRegistry('site',registryID,registry,reviewer),[])
+function checkPackage(dir, entry, registryKey, registryKid, authorKey, authorKid) {
+  assert.match(entry.plugin_id,/^[a-z0-9][a-z0-9-]*$/)
+  assert.match(entry.version,/^\d+\.\d+\.\d+$/)
+  assert.equal(entry.delivery_ref, entry.plugin_id+'-'+entry.version+'.bfp')
+  const file = dir+'/artifacts/'+entry.delivery_ref
+  assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),entry.artifact_sha256)
+  const envelope = json(file+'.sig.json')
+  assert.equal(envelope.checks_version,'1')
+  assert.equal(envelope.registry_key_id,registryKid)
+  const signedByAuthor = envelope.author_signed
+  assert.equal(signedByAuthor.manifest.author_key_id,authorKid)
+  for (const k of ['plugin_id','version','artifact_sha256']) assert.equal(signedByAuthor.manifest[k],entry[k])
+  signed(authorKey,signedByAuthor.manifest,signedByAuthor.author_signature)
+  signed(registryKey,signedByAuthor,envelope.registry_countersignature)
+  console.log('Verified',entry.delivery_ref,entry.artifact_sha256)
+}
+
+for (const entry of checkRegistry('site',registryID,registry,reviewer)) {
+  assert.notEqual(entry.plugin_id,'sample-skin')
+  const legal = entry.legal
+  assert(!entry.artifact_sha256.startsWith(legal.source_commit))
+  for (const digest of [legal.source_sha256,legal.provenance_sha256,...legal.notices.map(n=>n.sha256)]) {
+    assert.match(digest,/^[a-f0-9]{64}$/)
+    assert.notEqual(digest,entry.artifact_sha256)
+  }
+  checkPackage('site',entry,registry,registryID,author,authorID)
+}
 const entries = checkRegistry('site/sample','pages-sample',sample,sample)
 assert.equal(entries.length,1)
 const [entry] = entries
 assert.equal(entry.plugin_id,'sample-skin')
 assert.equal(entry.version,json('sample-skin/manifest.json').version)
 assert.equal(entry.version,json('sample-skin/bundle.json').Version)
-assert.match(entry.version,/^\d+\.\d+\.\d+$/)
-assert.equal(entry.delivery_ref, 'sample-skin-' + entry.version + '.bfp')
-const file = 'site/sample/artifacts/' + entry.delivery_ref
-assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),entry.artifact_sha256)
-const envelope = json(file + '.sig.json')
-assert.equal(envelope.checks_version,'1')
-assert.equal(envelope.registry_key_id,'pages-sample')
-const sampleAuthor = envelope.author_signed
-assert.equal(sampleAuthor.manifest.author_key_id,'pages-sample')
-for (const k of ['plugin_id','version','artifact_sha256']) assert.equal(sampleAuthor.manifest[k],entry[k])
-signed(sample,sampleAuthor.manifest,sampleAuthor.author_signature)
-signed(sample,sampleAuthor,envelope.registry_countersignature)
-console.log('Verified',entry.delivery_ref,entry.artifact_sha256)
+checkPackage('site/sample',entry,sample,'pages-sample',sample,'pages-sample')
