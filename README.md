@@ -1,6 +1,42 @@
-# Beamfall sample plugin registry
+# Beamfall plugin registry
 
-[Registry](https://beamfall.github.io/plugin-registry/) · [Signed catalog](https://beamfall.github.io/plugin-registry/catalog-index.v2.json)
+[Official registry](https://registry.beamfall.com/) · [Catalog](https://registry.beamfall.com/catalog-index.v2.json)
+
+The official registry starts empty. Core release builds pin the author and
+registry public keys. Never bootstrap trust from the download host. The
+reviewer key is bound by the signed catalog policy. The test registry uses
+separate keys under `/sample`. Re-register old Pages test clients at the
+new test URL because the Beamfall registry client rejects redirects.
+
+## Official publication
+
+Work on a trusted signing machine with the CORE-4669 developer CLI.
+Keep the three private keys outside the checkout and Actions. Verify source
+ownership, license, notice contents, archive revision and reproducibility
+before signing. For each approved package such as `dist/music.bfp`, provide
+`evidence/music.bfp/source.tar`, the actual notice files and a
+`provenance.json` containing `source_repository` (HTTPS), `source_commit`
+(full Git revision), `artifact_sha256`, `source_sha256`, and `notices`
+(an array of objects with relative `path` and `sha256`). Preserve the
+evidence with the release. Use only SDK-approved first-party IDs.
+
+```sh
+beamfall-plugin repo build --dir dist --evidence-dir evidence --out candidate \
+  --base-url https://registry.beamfall.com --sequence "$(date +%s)" \
+  --sign-key "$KEYS/registry.key" --key-id beamfall-registry-1 \
+  --author-key "$KEYS/author.key" --author-kid beamfall-author-1 \
+  --reviewer-key "$KEYS/reviewer.key" --reviewer-kid beamfall-reviewer-1 \
+  --checks-version 1
+```
+
+Use a fresh output directory. Review the signed catalog and package envelopes.
+Preserve older versioned packages, never overwrite a version with changed bytes,
+and retain the existing revocations file unless issuing a higher signed version.
+For rollback, reissue the known good catalog at a higher sequence.
+Rotate keys by shipping updated Core pins before switching signers.
+Actions verifies the signed files and publishes only `site/` from main.
+
+## Isolated sample registry
 
 This public test registry distributes Sample Skin, a declarative dark theme.
 It uses one test identity for registry, author and review signatures.
@@ -17,7 +53,7 @@ Verify the key independently before trusting it. Run the server on a free loopba
 data=$(mktemp -d)
 key=pages-sample=v1oriUo2nNQDx3B4Tfm64qJZKeJtnlfGKsQfTP5Nvnk
 beamfall plugin registry add --data-dir "$data" --id pages-sample --name "Pages Sample" \
-  --url https://beamfall.github.io/plugin-registry \
+  --url https://registry.beamfall.com/sample \
   --public-key "$key" --author-key "$key" --checks-version 1 --allow-third-party
 beamfall plugin search --data-dir "$data" --registry pages-sample
 beamfall plugin install --data-dir "$data" --registry pages-sample sample-skin
@@ -30,10 +66,9 @@ and startup with the same data directory.
 
 ## Publish a sample update
 
-Use Node.js 22+ and the Beamfall developer CLI. This example targets the
-`beamfall-plugin` tool from Core commit `01e4d28318d4abc0c0a26f435b3db89ff6518baf`.
+Use Node.js 22+ and the Beamfall developer CLI. Use a CLI with the explicit `--test-only` option.
 Bump both version fields in `sample-skin/`, then run
-`sh build.sh /absolute/path/to/registry.key` locally. Keep the key outside Git.
+`sh build-sample.sh /absolute/path/to/registry.key` locally. Keep the key outside Git.
 The build retains prior packages and the signed revocation list. Use an increasing
 clock for catalog sequences. A revocation change needs a separately signed list
 with a higher version.

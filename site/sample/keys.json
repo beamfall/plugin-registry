@@ -1,0 +1,9 @@
+{
+  "keys": [
+    {
+      "key_id": "pages-sample",
+      "algorithm": "Ed25519",
+      "public_key": "v1oriUo2nNQDx3B4Tfm64qJZKeJtnlfGKsQfTP5Nvnk"
+    }
+  ]
+}
