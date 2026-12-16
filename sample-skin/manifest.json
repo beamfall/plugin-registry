@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "pluginID": "sample-skin",
+  "version": "0.1.0",
+  "sdkFloor": "0.7.1",
+  "sdkCeiling": "0.7.1",
+  "runtime": "declarative",
+  "skins": [
+    {
+      "id": "sample-skin-dark",
+      "name": "Sample Skin Dark",
+      "mode": "dark",
+      "tokens": {
+        "accent": "#59b4ff",
+        "bgRoot": "#10141c",
+        "bgSurface": "#1a2230",
+        "text": "#f4f7fb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "ID": "sample-skin",
+  "Version": "0.1.0",
+  "SDKFloor": "0.7.1",
+  "SDKCeiling": "0.7.1",
+  "DisplayName": "Sample Skin",
+  "MediaLabel": "Item",
+  "MediaClasses": null,
+  "Accent": "",
+  "StoreSensitivity": "",
+  "IdentificationPolicy": "",
+  "MediaFields": null,
+  "MediaSorts": null,
+  "LockableMediaFields": null,
+  "MediaClassLabels": null,
+  "MediaSubtitle": null,
+  "CertificationScale": null,
+  "LibraryDefaults": {
+    "Restricted": false,
+    "Icon": ""
+  },
+  "InteractiveSidecars": null,
+  "Engagement": {
+    "ResumeMedia": null,
+    "PlaysAlone": false,
+    "SelectPlays": false,
+    "EventKinds": null
+  },
+  "EntityKinds": null,
+  "Layouts": [
+    {
+      "ID": "home",
+      "Role": "browse",
+      "Archetype": "",
+      "EntityKind": "",
+      "Sections": [
+        {
+          "ID": "all-items",
+          "Kind": "grid",
+          "Title": "All Items",
+          "ArtworkSlot": "",
+          "Source": {
+            "Kind": "all-items",
+            "EntityKind": "",
+            "FieldFilters": null,
+            "EntityFilter": null,
+            "Seed": "",
+            "Value": ""
+          },
+          "FilterOptions": null,
+          "PlaybackAffordances": null
+        }
+      ]
+    }
+  ],
+  "Scrapers": null,
+  "Importers": null,
+  "ConfigFields": [
+    {
+      "Name": "greeting",
+      "Type": "text",
+      "Label": "Greeting Prefix",
+      "Required": false,
+      "Default": "Hello",
+      "Options": null,
+      "Scopes": [
+        "server"
+      ]
+    }
+  ],
+  "Permissions": null,
+  "Actions": null,
+  "ControlPolicy": "",
+  "FamilyScopes": null,
+  "ScrobbleMatch": null,
+  "ScrobbleTarget": null,
+  "Interop": null,
+  "LabelMaps": null,
+  "FeatureEligibility": null
+}
