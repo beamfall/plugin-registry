@@ -24,8 +24,9 @@ and 0.0.5 use the same source because v0.0.4 excludes SDK 0.7.1.
 
 Core checks entity names across dynamically installed bundles. Film & TV
 shares names with Music (genre) and Podcasts (show and person). Music and
-Photos both declare album. Use separate Core-only profiles for conflicting
-plugins or a build with the plugins bundled.
+Photos both declare album. Audiobook shares person with Film & TV and
+Podcasts, and genre with Film & TV and Music. Use separate Core-only server
+data directories for conflicting plugins or a build with the plugins bundled.
 
 ## Reproduce a package
 
