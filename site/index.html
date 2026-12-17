@@ -4,8 +4,20 @@
 <style>body{max-width:42rem;margin:10vh auto;padding:1rem;font:1.15rem/1.6 system-ui;color:#182636}a{color:#125690}</style>
 <h1>Beamfall plugin registry</h1>
 <p>Beamfall checks the catalog against public keys shipped with the server.</p>
-<h2>Audiobook 0.1.28</h2>
-<p>On a Core-only server, open Console → Plugin Store and refresh the official catalog. Install Audiobook and restart the server. This package supplies declarative library and metadata definitions. Standard builds already include Audiobook.</p>
-<p><a href="https://github.com/beamfall/plugin-audiobook/tree/v0.1.28">Source and license</a></p>
+<h2>First-party plugins</h2>
+<p>On a Core-only server, open Console → Plugin Store and choose Refresh list. Select Install or Update, then Apply now. Bundled plugins update with the server.</p>
+<p>Choose a package to see its source, license and build evidence.</p>
+<ul>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/audiobook/0.1.28">Audiobook 0.1.28</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/filmtv/0.1.38">Film &amp; TV 0.1.38</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/karaoke/0.1.18">Karaoke 0.1.18</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/livetv/0.0.7">Live TV 0.0.7</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/music/0.1.27">Music 0.1.27</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/photos/0.1.21">Photos 0.1.21</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/podcasts/0.1.24">Podcasts 0.1.24</a></li>
+<li><a href="https://github.com/beamfall/plugin-registry/tree/main/evidence/requests/0.0.5-rc.1">Requests 0.0.5-rc.1</a></li>
+</ul>
+<p>These packages provide declarative definitions. Compiled parsers, importers and live providers require a build that includes them. Requests includes only the host bundle.</p>
+<p>Some packages share entity names and cannot be installed together. See the <a href="https://github.com/beamfall/plugin-registry#compatibility">compatibility notes</a>.</p>
 <p><a href="catalog-index.v2.json">Signed catalog</a> · <a href="revocations.json">Revocations</a> · <a href="trust-roots.json">Public keys</a></p>
 <p><a href="https://github.com/beamfall/plugin-registry">Publication guide</a> · <a href="sample/">Separate test registry</a></p></html>

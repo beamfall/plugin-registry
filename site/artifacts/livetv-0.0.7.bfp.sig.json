@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "livetv",
+      "version": "0.0.7",
+      "artifact_sha256": "4109d2429840aa8fa089de3a9a21f52df9d6cb871fc132226ef6809ee92987d8",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:48Z"
+    },
+    "author_signature": "ZDqiUqqPTueEqjFEmRYFViL_D4WL3kqsW02Mw4Z5LS5kGpMO-0ZZdf8-r86bxjMQpWP19UM5jlPU-Hp2z8zTAg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "DL4PNpeRseyPty4zw7frXJhtODvcIhsokdljKMNG9IO7npDo1rHXxbQ0j_U06lK34nIt_Gd7XzHDKBe1SIHrCA"
+}

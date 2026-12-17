@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-filmtv",
+  "source_commit": "c6dcd80d3e24c1a5b1281b92d8432041c1edfac2",
+  "artifact_sha256": "74f9f3e26ef51ee21ccecc70699299d7d1576711ce89bf09cb26ee333c2eeeac",
+  "source_sha256": "d06586743da782d0775ea7eb0588a941a27aae70ae8331679831bb901f400f1d",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    }
+  ]
+}
