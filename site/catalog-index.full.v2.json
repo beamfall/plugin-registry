@@ -1,0 +1,307 @@
+{
+  "index": {
+    "schema_version": 2,
+    "sequence": 1797515000,
+    "issued_at": "2026-12-17T13:43:20Z",
+    "policy_sha256": "de73211b13a98615e416b36d546066ebbd3cf5dbaf2f9626daf4d059fe552aff",
+    "entries": [
+      {
+        "plugin_id": "archive",
+        "version": "0.2.1",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "be05a1d08fabde40980104c37d47bb076e3c78954d91569976d4f68b20052887",
+        "delivery_ref": "archive-0.2.1.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-archive",
+          "source_commit": "31698df46d003cec91838117f4eb0bc01fb28c94",
+          "source_sha256": "439ae46ab1a2af822e36e4240214ab6305eab63dac911b4bdc2c16c7e1309fc0",
+          "provenance_sha256": "7cdb65f394ba473a0efebb7ce8932640ea7ba028d2bfe49ad6a691a6ddc9f14f",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "d1bf7fcecdefd78740d750fc7a9cb4633b02c10500827d6503b02de5f8ee554b",
+            "signature": "kdB6phUJuSd9S-DGMCbZBIE3GI30wNIA_cSbGVz_F0a-EpAWOTIo3lwZTQYKsJwWzuetHRjhZPzexidJn8E8Dw"
+          }
+        }
+      },
+      {
+        "plugin_id": "audiobook",
+        "version": "0.1.28",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "41e86c956bebd9c088d7e8a9237c2834fa0dd4abba6b4f0685cd28b267637ff2",
+        "delivery_ref": "audiobook-0.1.28.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-audiobook",
+          "source_commit": "6e597f8f2c477ea3b2def41423164c524fed029a",
+          "source_sha256": "55c783ed441055c4a3091b9c689f6881c05a9d24a6538b654d5020a462521db0",
+          "provenance_sha256": "9adf21d3fe112862198d71cbd595dca06255d320ce4735060df0eb7d79109055",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "83f41029dd96a437931f410014ebeb7252502949ca174e8f43b9dd25530f0d0a",
+            "signature": "LamMDEEgF-apwGRM8vpE_O3f1vKhDIDPzKwNZza9d7dvKgusuRNDEQfxUnRPx-vUP2H8c9bnRfAg6JK9qv-7CA"
+          }
+        }
+      },
+      {
+        "plugin_id": "filmtv",
+        "version": "0.1.39",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "2e7de4cecf9b2feebc74a55b4db7f1250bc6e47186d9b23d17e348d01a8a0ee1",
+        "delivery_ref": "filmtv-0.1.39.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-filmtv",
+          "source_commit": "a758ff646b09c3a1b4414ab49fad2395df22dcd3",
+          "source_sha256": "d8181f9ea950367c0c9a7908dcb8b58e655ab8b60ef2aace9374c4a44565548f",
+          "provenance_sha256": "1615fd15a67e235fbc90c1dda8e81f6cba0a7e98a68c401c924b0e177d750971",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "8eee57ee013220ceb34d9fd60edba23a2311635f8e9b89d6974e7f989b9cd6cf",
+            "signature": "tOWVWj3LTwgogntIciB0hogY_tQYfl-77LWCWYR1x4hzw21RqcqxZKJCCy6lKhIx1fdv7-V45e8SO2OWkl7pDw"
+          }
+        }
+      },
+      {
+        "plugin_id": "karaoke",
+        "version": "0.1.19",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "904e249ac583b40ce31547d1444123dc228b713bce3809d1c19d726c373c85c6",
+        "delivery_ref": "karaoke-0.1.19.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-karaoke",
+          "source_commit": "f5ef78aa80cb7b97d1bdaeecd68ff8d8186909c2",
+          "source_sha256": "03a6597e34912bf1f331b747b027792e4124ea8c18a9334b6f6096febed2c31f",
+          "provenance_sha256": "50f551330ff925f6ce258302563600b63ffd4fd77449f0f946d6ae9a7ebedbc8",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "df5daccebac982eb7e0458c3f00d2694674f0437fd6cb21ed82c1d0f14a133d5",
+            "signature": "IwgTH1yNnCMj9FkSJXMzqMuNxdl8-vHsWWDNXZIZ-R2cZm6VrdogJigZpi65P2NsEJn-x61qcBgFM-Q87f3bDA"
+          }
+        }
+      },
+      {
+        "plugin_id": "livetv",
+        "version": "0.0.8",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "9f22828799d35c199e3521b816c1f31cedee3ef0e6ed29987b664a2b007f1193",
+        "delivery_ref": "livetv-0.0.8.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            },
+            {
+              "path": "THIRD_PARTY_NOTICES.md",
+              "sha256": "882b94a3c5427d5f0f5979dc25d303278605bf8073a4eb4620022e9d07d4e572"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-livetv",
+          "source_commit": "fcd56cd3bc3194892d8412dfa0b5410caae4cc25",
+          "source_sha256": "92a86684ae471c9dcfea818981e00d9648f12b838bd728ef7ae026ed59b74444",
+          "provenance_sha256": "e260503779a74a83f82d86103a90b5729a7559f7d163d44f058597f9ae534be3",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "01499659721ba0bbf1ab35ddc7f34129f9a1f7a95315b7f6758fae4b7edd51d7",
+            "signature": "1SiBkdo30WdZQ0wHVLemZigaW6hYzvago6m8nc6BszvK-sG4--WnODZXHwoxrcDNQf0C2_D8YnGcJO9rpBXiCg"
+          }
+        }
+      },
+      {
+        "plugin_id": "music",
+        "version": "0.1.28",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "2932abae9dde90cb29c8dbd0c02a2651f97d9d68a748ce00960e6764ce116399",
+        "delivery_ref": "music-0.1.28.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-music",
+          "source_commit": "2c573f36410ffb3f0d9e911e9b5176f9ccadfaec",
+          "source_sha256": "152900072eb93290d9e0e0488631275cfc6d394b4ecdd3609087150de7fe2808",
+          "provenance_sha256": "b560d6df1307b707ca87010a5df662f49f5c3f3016916e8fcc9edf034f8ea579",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "4d5b48afac158240e3b9c89d335ff2796afa3e4a8649aa446326132896ec5554",
+            "signature": "pdiqF2Lj-WL30pbGirTGgYgd_gyUMhKdaQfEe6fbBCrkpz_7n93cbs3lud2zkXjAFS9R6D8PGbowgCDx-u45Aw"
+          }
+        }
+      },
+      {
+        "plugin_id": "photos",
+        "version": "0.1.22",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "1bc190f0b2ceeb30b2832d92d7eba08596641dceffd3e380027a1692ff41bae6",
+        "delivery_ref": "photos-0.1.22.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            },
+            {
+              "path": "THIRD_PARTY_NOTICES.md",
+              "sha256": "eb4948537b088ec6d565d68024a5879bab77f6dee24a4f5f305e30946ec8ecf6"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-photos",
+          "source_commit": "e5f2e25dc10a841f3de609f9788f80b9ed44fd84",
+          "source_sha256": "d0db9b2e2b0f03303dc5d7767e65829b91678bcae283d0bb98324359a136c45f",
+          "provenance_sha256": "64263999d82e608e55a74c01c684788d83d3979d26472e21faffe48c2c428c4c",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "1edb69287e839da3ed99b72f0a4b7d727601a0b8de47628c641836341815f54f",
+            "signature": "HUVd4HhAt0TJAfVDcDSF4BPS7PdclvB8cietxp-hPUFCB5WmWBToSqKmvi-D3JknlMW83Nbb_gwhurerPBByAg"
+          }
+        }
+      },
+      {
+        "plugin_id": "podcasts",
+        "version": "0.1.25",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "93dc001a9994bcdd100816ac635fa6058f0c313bb53304782822fb07af6ae78d",
+        "delivery_ref": "podcasts-0.1.25.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            },
+            {
+              "path": "THIRD_PARTY_NOTICES.md",
+              "sha256": "683d254d1a97fd3b3bde7769b98ecc97794ac23bc2894eda32be935b4a0a5bf5"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-podcasts",
+          "source_commit": "d4b23e66c59fa6f0b731f0d07ff623c9830d2fa5",
+          "source_sha256": "9bb92ab1e102536586d88982ed98059ed4190a1c742fa600ed60e2e60f4ad4e1",
+          "provenance_sha256": "0d43ef0535e3a8d233e90a38457a1968bea32a6dee3c85e2203f406f5708f6f9",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "f1d04ad1e1bf3bac1fca98cce0b12e4ed32bd68065bb5e4466308b154fdcde5f",
+            "signature": "28KymclZVnggXlCNxJb5NnmRDK2hnQAwFu2D5LaN6PEiOWHF7_OyAqU0upV_EytYrRxa7AiJDS13oxcX-H2JCw"
+          }
+        }
+      },
+      {
+        "plugin_id": "requests",
+        "version": "0.0.5",
+        "sdk_floor": "0.7.1",
+        "sdk_ceiling": "0.7.1",
+        "artifact_sha256": "f1ae1a6e7fed79d7320613131ae4e79819999840a7174a7b2a8fee543ae649bb",
+        "delivery_ref": "requests-0.0.5.bfp",
+        "legal": {
+          "license_expression": "AGPL-3.0-only",
+          "notices": [
+            {
+              "path": "LICENSE",
+              "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+            }
+          ],
+          "source_repository": "https://github.com/beamfall/plugin-requests",
+          "source_commit": "28d9a0c566bb88813bd5b46f3eb6e59c60b8b34a",
+          "source_sha256": "23dd59a0651928c05792a076e0ba01c22f4118aa16af5285f1fbeb1547cb93d9",
+          "provenance_sha256": "4f36d0ec9a055efd9a9765c3cd7e0ca1a5688f4fe323c3ee4ddc27841ab03132",
+          "rights_attestation": {
+            "reviewer_key_id": "beamfall-reviewer-1",
+            "reviewer_identity": "Repository Maintainer",
+            "reviewed_at": "2026-12-17T13:43:20Z",
+            "disposition": "approved",
+            "sha256": "f1b179b9d33d53e26e0e267c09876e5fc738c60d35c2d5cb17383d34d7cd795c",
+            "signature": "d4eY2OnNtzjZ2ETHSK6gScGRZsI39w_KgwLjNKpMPrsqR1p6oWB4TJwgLY2_dumba9_ZRSCgxLWxyjjhH8g5Bg"
+          }
+        }
+      }
+    ]
+  },
+  "policy": {
+    "policy": {
+      "policy_id": "REPO-POLICY-1",
+      "issued_at": "2026-12-17T13:43:20Z",
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-only",
+          "source_offer_required": false
+        }
+      ],
+      "reviewers": [
+        {
+          "key_id": "beamfall-reviewer-1",
+          "identity": "Repository Maintainer",
+          "public_key": "08eC8yFr7Cpy4Ah4McFO3Svi44U05jYcR33wclyc-Dk"
+        }
+      ],
+      "attestation_max_age_days": 365
+    },
+    "registry_key_id": "beamfall-registry-1",
+    "signature": "1tIShX1Mg1iKWJad1m9HnYTv6awZM6aSg3a-gWsGoop7loBaIqIeXbL87Zwrgdt8wbR0ewTF7b7KSMr9u5EiDA"
+  },
+  "registry_key_id": "beamfall-registry-1",
+  "signature": "U7IvyhU7GQwncRo-nG8MFo2njjsnlntfhUgY_cMTUsWAkeG1zbIFOv49FOqyEjS3w09DFmSO_UTuLmtZ9nm3DQ"
+}

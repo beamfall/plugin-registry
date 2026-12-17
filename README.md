@@ -1,6 +1,6 @@
 # Beamfall plugin registry
 
-[Official registry](https://registry.beamfall.com/) · [Catalog](https://registry.beamfall.com/catalog-index.v2.json)
+[Official registry](https://registry.beamfall.com/) · [Catalog](https://registry.beamfall.com/catalog-index.full.v2.json)
 
 The official registry distributes first-party packages. Core release builds pin the author and
 registry public keys. Never bootstrap trust from the download host. The
@@ -22,11 +22,12 @@ contains the complete host build inputs from v0.0.5 (bundle.go, go.mod,
 go.sum and LICENSE). No provider workers are included. Both 0.0.5-rc.1
 and 0.0.5 use the same source because v0.0.4 excludes SDK 0.7.1.
 
-Core checks entity names across dynamically installed bundles. Film & TV
-shares names with Music (genre) and Podcasts (show and person). Music and
-Photos both declare album. Audiobook shares person with Film & TV and
-Podcasts, and genre with Film & TV and Music. Use separate Core-only server
-data directories for conflicting plugins or a build with the plugins bundled.
+Core builds with [#312](https://github.com/beamfall/core/pull/312) can
+install all nine packages together, including Archive. Older builds use the
+[eight-package catalog](https://registry.beamfall.com/catalog-index.v2.json)
+and may reject bundles with overlapping entity names. Upgrade Core before
+combining them. The Store still rejects conflicting archetypes and shared
+names claimed by third-party or sideloaded packages.
 
 ## Reproduce a package
 
@@ -82,6 +83,16 @@ beamfall-plugin repo build --dir dist --evidence-dir evidence --out candidate \
   --reviewer-key "$KEYS/reviewer.key" --reviewer-kid beamfall-reviewer-1 \
   --checks-version 1
 ```
+
+Publish two independently signed schema 2 catalogs. Build the full set with
+the CLI from Core #312 or later and copy its index to
+`site/catalog-index.full.v2.json`. Build the original eight packages separately
+for `site/catalog-index.v2.json`. Keep those packages identical across indexes.
+Older clients reject the entire index if they encounter Archive. When updating
+both, sign the full index at a higher sequence than the legacy one so upgraded
+clients advance their cached catalog. Preserve the signed snapshot under
+`site/snapshots/` for upgrade tests on fresh server data only. Its sequence
+predates both active catalogs. No shipping client selects it.
 
 Use a fresh output directory. Review the signed catalog and package envelopes.
 Preserve older versioned packages, never overwrite a version with changed bytes,

@@ -16,7 +16,7 @@ assert.deepEqual(roots,{
   registries:{[registryID]:{publicKey:registry,checksVersions:['1']}},
   firstPartyAuthorKeyIDs:[authorID]
 })
-assert.deepEqual(readdirSync('site').filter(name=>name!=='artifacts').sort(),['catalog-index.v2.json','index.html','keys.json','revocations.json','sample','trust-roots.json'])
+assert.deepEqual(readdirSync('site').filter(name=>name!=='artifacts').sort(),['catalog-index.full.v2.json','catalog-index.v2.json','index.html','keys.json','revocations.json','sample','snapshots','trust-roots.json'])
 
 function canonical(payload) {
   return JSON.stringify(payload, (_, v) =>
@@ -27,8 +27,8 @@ function signed(x, payload, signature) {
   const key = createPublicKey({format:'jwk',key:{kty:'OKP',crv:'Ed25519',x}})
   assert(verify(null, Buffer.from(canonical(payload)), key, Buffer.from(signature,'base64url')), 'invalid signature')
 }
-function checkRegistry(dir, registry_key_id, x, reviewerKey) {
-  const catalog = json(dir+'/catalog-index.v2.json')
+function checkRegistry(dir, registry_key_id, x, reviewerKey, file='catalog-index.v2.json') {
+  const catalog = json(dir+'/'+file)
   const revocations = json(dir+'/revocations.json')
   for (const doc of [catalog, catalog.policy, revocations]) assert.equal(doc.registry_key_id,registry_key_id)
   signed(x,{index:catalog.index,registry_key_id},catalog.signature)
@@ -43,7 +43,7 @@ function checkRegistry(dir, registry_key_id, x, reviewerKey) {
   assert.equal(createHash('sha256').update(canonical(catalog.policy.policy)).digest('hex'),catalog.index.policy_sha256)
   assert.deepEqual(catalog.policy.policy.reviewers.map(r=>r.public_key),[reviewerKey])
   assert.deepEqual(json(dir+'/keys.json').keys,[{key_id:registry_key_id,algorithm:'Ed25519',public_key:x}])
-  return catalog.index.entries
+  return catalog.index
 }
 
 function checkPackage(dir, entry, registryKey, registryKid, authorKey, authorKid) {
@@ -63,7 +63,20 @@ function checkPackage(dir, entry, registryKey, registryKid, authorKey, authorKid
   console.log('Verified',entry.delivery_ref,entry.artifact_sha256)
 }
 
-for (const entry of checkRegistry('site',registryID,registry,reviewer)) {
+const legacy = checkRegistry('site',registryID,registry,reviewer)
+const full = checkRegistry('site',registryID,registry,reviewer,'catalog-index.full.v2.json')
+const baseline = checkRegistry('site',registryID,registry,reviewer,'snapshots/initial-nine.v2.json')
+assert(baseline.sequence < legacy.sequence && legacy.sequence < full.sequence)
+const ids = index => index.entries.map(e => e.plugin_id).sort()
+assert.deepEqual(ids(legacy), ['audiobook','filmtv','karaoke','livetv','music','photos','podcasts','requests'])
+assert.deepEqual(ids(full), ['archive', ...ids(legacy)])
+assert.deepEqual(ids(baseline), ids(full))
+for (const entry of legacy.entries) {
+  const current = full.entries.find(e => e.plugin_id === entry.plugin_id)
+  assert.equal(current.version, entry.version)
+  assert.equal(current.artifact_sha256, entry.artifact_sha256)
+}
+for (const entry of [...legacy.entries, ...full.entries, ...baseline.entries]) {
   assert.notEqual(entry.plugin_id,'sample-skin')
   const legal = entry.legal
   assert(!entry.artifact_sha256.startsWith(legal.source_commit))
@@ -73,7 +86,7 @@ for (const entry of checkRegistry('site',registryID,registry,reviewer)) {
   }
   checkPackage('site',entry,registry,registryID,author,authorID)
 }
-const entries = checkRegistry('site/sample','pages-sample',sample,sample)
+const {entries} = checkRegistry('site/sample','pages-sample',sample,sample)
 assert.equal(entries.length,1)
 const [entry] = entries
 assert.equal(entry.plugin_id,'sample-skin')
