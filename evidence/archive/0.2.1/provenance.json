@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-archive",
+  "source_commit": "31698df46d003cec91838117f4eb0bc01fb28c94",
+  "artifact_sha256": "be05a1d08fabde40980104c37d47bb076e3c78954d91569976d4f68b20052887",
+  "source_sha256": "439ae46ab1a2af822e36e4240214ab6305eab63dac911b4bdc2c16c7e1309fc0",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    }
+  ]
+}
