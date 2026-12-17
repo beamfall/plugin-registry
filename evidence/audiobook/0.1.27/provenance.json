@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-audiobook",
+  "source_commit": "e4ba7139fac401e9961b5ae7ade348c794f6278d",
+  "artifact_sha256": "2cf2cc8842095f93518a4f53714680791c7410ce77e6afd399a8dcfe0f50b29b",
+  "source_sha256": "61f0c6474fbfffb4f708cace43c82f5e4f5911006a9cab406f59a59f993a9406",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    }
+  ]
+}
