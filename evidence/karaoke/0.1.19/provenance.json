@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-karaoke",
+  "source_commit": "f5ef78aa80cb7b97d1bdaeecd68ff8d8186909c2",
+  "artifact_sha256": "904e249ac583b40ce31547d1444123dc228b713bce3809d1c19d726c373c85c6",
+  "source_sha256": "03a6597e34912bf1f331b747b027792e4124ea8c18a9334b6f6096febed2c31f",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    }
+  ]
+}

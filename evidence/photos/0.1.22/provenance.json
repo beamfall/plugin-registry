@@ -1,0 +1,16 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-photos",
+  "source_commit": "e5f2e25dc10a841f3de609f9788f80b9ed44fd84",
+  "artifact_sha256": "1bc190f0b2ceeb30b2832d92d7eba08596641dceffd3e380027a1692ff41bae6",
+  "source_sha256": "d0db9b2e2b0f03303dc5d7767e65829b91678bcae283d0bb98324359a136c45f",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "eb4948537b088ec6d565d68024a5879bab77f6dee24a4f5f305e30946ec8ecf6"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "photos",
+      "version": "0.1.22",
+      "artifact_sha256": "1bc190f0b2ceeb30b2832d92d7eba08596641dceffd3e380027a1692ff41bae6",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:49Z"
+    },
+    "author_signature": "PzLOS9XZdnze1OjKlu3Kh0jVBmJ6rBb-9hPbsmi2d3qZtskxv_ziaUgp7ssPTBNO2_4JgDsblZwYhvqfitLkAg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "CroRwyNpak1GkfOUOr-BiMtotiMaw1ZTypLI854Fb0LhohEdFeusBgKWiQujEQdu3wlop7jlrdVGh4BROTZ2AQ"
+}

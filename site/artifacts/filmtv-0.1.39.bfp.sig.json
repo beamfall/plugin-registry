@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "filmtv",
+      "version": "0.1.39",
+      "artifact_sha256": "2e7de4cecf9b2feebc74a55b4db7f1250bc6e47186d9b23d17e348d01a8a0ee1",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:49Z"
+    },
+    "author_signature": "KZRHegIyJ2YZdXJUb-aKGTmXlbPEb1E8pX6FCn5856uUkWCXsyRo-lyPqVSsQrG01xKUKe1vN9csRvmcOvOrBg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "BDV6LXCDNBTqOhaBQ8EJ2SbgDfAF_92Sqs8Fr5SQnTeT47a1TremfWhfwHRtdrKXIerg_o0CC3isLMuDXIZMAQ"
+}

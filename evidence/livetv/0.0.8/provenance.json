@@ -1,0 +1,16 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-livetv",
+  "source_commit": "fcd56cd3bc3194892d8412dfa0b5410caae4cc25",
+  "artifact_sha256": "9f22828799d35c199e3521b816c1f31cedee3ef0e6ed29987b664a2b007f1193",
+  "source_sha256": "92a86684ae471c9dcfea818981e00d9648f12b838bd728ef7ae026ed59b74444",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "882b94a3c5427d5f0f5979dc25d303278605bf8073a4eb4620022e9d07d4e572"
+    }
+  ]
+}
