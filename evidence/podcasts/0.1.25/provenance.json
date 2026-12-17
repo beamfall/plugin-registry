@@ -1,0 +1,16 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-podcasts",
+  "source_commit": "d4b23e66c59fa6f0b731f0d07ff623c9830d2fa5",
+  "artifact_sha256": "93dc001a9994bcdd100816ac635fa6058f0c313bb53304782822fb07af6ae78d",
+  "source_sha256": "9bb92ab1e102536586d88982ed98059ed4190a1c742fa600ed60e2e60f4ad4e1",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "683d254d1a97fd3b3bde7769b98ecc97794ac23bc2894eda32be935b4a0a5bf5"
+    }
+  ]
+}

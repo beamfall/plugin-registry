@@ -1,0 +1,12 @@
+{
+  "source_repository": "https://github.com/beamfall/plugin-music",
+  "source_commit": "2c573f36410ffb3f0d9e911e9b5176f9ccadfaec",
+  "artifact_sha256": "2932abae9dde90cb29c8dbd0c02a2651f97d9d68a748ce00960e6764ce116399",
+  "source_sha256": "152900072eb93290d9e0e0488631275cfc6d394b4ecdd3609087150de7fe2808",
+  "notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    }
+  ]
+}

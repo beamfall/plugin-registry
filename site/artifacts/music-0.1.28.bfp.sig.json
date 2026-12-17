@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "music",
+      "version": "0.1.28",
+      "artifact_sha256": "2932abae9dde90cb29c8dbd0c02a2651f97d9d68a748ce00960e6764ce116399",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:49Z"
+    },
+    "author_signature": "bHFhZ82C3_koiz2JpWA3z4pbzVf-EL_dqS2KbOoIVIO1w2a3EoCUS1jijL1q-4YslcF7xnyh6flsfCdBSM-3Aw"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "zXzxNtZAtpu0v4nx2BlMJ-WALHwcNlyHAp_vkISFutjbIu_Gm-eXV02fMV0iyj7uKdMqnrfYo8SiTNETwIE6DQ"
+}
