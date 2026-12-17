@@ -1,17 +1,17 @@
 {
   "index": {
     "schema_version": 2,
-    "sequence": 1797465996,
-    "issued_at": "2026-12-17T00:06:36Z",
-    "policy_sha256": "d0f899f541af9d1e2e131f60ce69a48048afa89dda6d54937ccca1dc08df51f0",
+    "sequence": 1797465997,
+    "issued_at": "2026-12-17T00:06:37Z",
+    "policy_sha256": "3d07837e0159b1d5c7fe2e2d3d1eb3bba3b2d5e9cc8da03dae602cdff94b3bfa",
     "entries": [
       {
         "plugin_id": "audiobook",
-        "version": "0.1.27",
+        "version": "0.1.28",
         "sdk_floor": "0.7.1",
         "sdk_ceiling": "0.7.1",
-        "artifact_sha256": "2cf2cc8842095f93518a4f53714680791c7410ce77e6afd399a8dcfe0f50b29b",
-        "delivery_ref": "audiobook-0.1.27.bfp",
+        "artifact_sha256": "41e86c956bebd9c088d7e8a9237c2834fa0dd4abba6b4f0685cd28b267637ff2",
+        "delivery_ref": "audiobook-0.1.28.bfp",
         "legal": {
           "license_expression": "AGPL-3.0-only",
           "notices": [
@@ -21,16 +21,16 @@
             }
           ],
           "source_repository": "https://github.com/beamfall/plugin-audiobook",
-          "source_commit": "e4ba7139fac401e9961b5ae7ade348c794f6278d",
-          "source_sha256": "61f0c6474fbfffb4f708cace43c82f5e4f5911006a9cab406f59a59f993a9406",
-          "provenance_sha256": "ea45290b7a5985aef5f82b46afd8a3a44325ec253a47eab04b5f2bc0735d9d01",
+          "source_commit": "6e597f8f2c477ea3b2def41423164c524fed029a",
+          "source_sha256": "55c783ed441055c4a3091b9c689f6881c05a9d24a6538b654d5020a462521db0",
+          "provenance_sha256": "9adf21d3fe112862198d71cbd595dca06255d320ce4735060df0eb7d79109055",
           "rights_attestation": {
             "reviewer_key_id": "beamfall-reviewer-1",
             "reviewer_identity": "Repository Maintainer",
-            "reviewed_at": "2026-12-17T00:06:36Z",
+            "reviewed_at": "2026-12-17T00:06:37Z",
             "disposition": "approved",
-            "sha256": "06b5f7b7af706d2c42e02155a035666c2709bb8e156cba29872c6fde9a97d879",
-            "signature": "VkuvoTPNlNbwmfxzXh2T2P6SfFTEx_a0ZhvWBjtCWwBw4dOt5x9J3nzXko5oRhT77gDLK-BSE0e3YC7RaFleDA"
+            "sha256": "b21e6d1312c91c88ddc63eb027220e4b31d57a5ba4d4cf745582b6a209183ea0",
+            "signature": "xaLMi7SkV7he1J8hJIpBZpE2mK7J7a-7i0mZ_LjaRTmVJNQ4bR2idOG-oTdv1aS9r_VvbAEW91Uh3DqtIsTMAA"
           }
         }
       }
@@ -39,7 +39,7 @@
   "policy": {
     "policy": {
       "policy_id": "REPO-POLICY-1",
-      "issued_at": "2026-12-17T00:06:36Z",
+      "issued_at": "2026-12-17T00:06:37Z",
       "licenses": [
         {
           "expression": "AGPL-3.0-only",
@@ -56,8 +56,8 @@
       "attestation_max_age_days": 365
     },
     "registry_key_id": "beamfall-registry-1",
-    "signature": "nC-Zaia8BzHt8GENb5WUdoMPOVtXJhJ21wir7AYoQ8barhMcvbYTo6UtOd8Urhgd9bCTcSsIeg81ZQoszcEiBQ"
+    "signature": "II5Y0xMuGWpe2bX7L1FmLQQSJvo5ET1hlE-CF6rjBItZXzHfHDhePXcft4Ek__liiWE2EE8E3z22Xj0-EMe6Bg"
   },
   "registry_key_id": "beamfall-registry-1",
-  "signature": "aPkMR7dxsfVNWbtD9CWOKDbLz23yOPQC7PEFyZujEaxlvwvrIFPPL6IAhuHwC-XPwG_gy1DLihJW7wMpXgHiDA"
+  "signature": "SiVlCSjsHpdeVDto52l2TKoS4Led9kHaINRSPGkYNUAhRPQp46LL11503z7U4dqMTSDWi5oswcMD0lmpr4uJDw"
 }

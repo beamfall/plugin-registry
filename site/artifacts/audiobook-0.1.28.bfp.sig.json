@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "audiobook",
+      "version": "0.1.28",
+      "artifact_sha256": "41e86c956bebd9c088d7e8a9237c2834fa0dd4abba6b4f0685cd28b267637ff2",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T00:06:37Z"
+    },
+    "author_signature": "HZDFt3VmV9eVUZVhZeqgyi88e1mvg_s4yNYNmAp2hlo9T4yIDUiqI1O_PPk8OP9uX-1r3mX2uhoEBwp13f0hDg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "DTPe_aBOBaq2Nqua7f29Q0Gytl3IzChMAJszQ4z4hlC2eup7DjZMMCLMY17p5CmJpC3YmIF6yaZdZVh_dLjBDw"
+}
