@@ -2,25 +2,40 @@
 
 [Official registry](https://registry.beamfall.com/) · [Catalog](https://registry.beamfall.com/catalog-index.v2.json)
 
-The official registry distributes Audiobook. Core release builds pin the author and
+The official registry distributes first-party packages. Core release builds pin the author and
 registry public keys. Never bootstrap trust from the download host. The
 reviewer key is bound by the signed catalog policy. The test registry uses
 separate keys under `/sample`. Re-register old Pages test clients at the
 new test URL because the Beamfall registry client rejects redirects.
 
-## Audiobook
+## Compatibility
 
-On a Core-only release build, open Console → Plugin Store, refresh the official
-catalog and install Audiobook. Restart the server to activate it. Standard
-builds already include Audiobook. The Store package contains the declarative
-bundle only. Compiled Go parsers and importers remain part of the bundled build.
+On a Core-only release build, open Console → Plugin Store and choose
+**Refresh list**. Select **Install** or **Update**, then **Apply now**.
+Refresh again after restart to confirm the installed version. Plugins
+compiled into the server update with the server.
 
-The package version follows the [source tag](https://github.com/beamfall/plugin-audiobook/tags).
-Both v0.1.27 and v0.1.28 declare 0.1.4 internally. To reproduce a package,
-extract the corresponding `evidence/audiobook/<version>/source.tar.gz`
-and run the following exporter from the extracted module using
-`GOWORK=off go run /path/to/export.go <version> > bundle.json`.
-The source digest covers the uncompressed Git archive.
+Store packages provide declarative definitions. Compiled parsers, importers,
+live providers and other Go hooks require a build that includes them.
+The Requests package contains the host bundle only. Its source archive
+contains the complete host build inputs from v0.0.5 (bundle.go, go.mod,
+go.sum and LICENSE). No provider workers are included. Both 0.0.5-rc.1
+and 0.0.5 use the same source because v0.0.4 excludes SDK 0.7.1.
+
+Core checks entity names across dynamically installed bundles. Film & TV
+shares names with Music (genre) and Podcasts (show and person). Music and
+Photos both declare album. Audiobook shares person with Film & TV and
+Podcasts, and genre with Film & TV and Music. Use separate Core-only server
+data directories for conflicting plugins or a build with the plugins bundled.
+
+## Reproduce a package
+
+Extract `evidence/<id>/<version>/source.tar.gz`. The digest in provenance
+covers the uncompressed Git archive. Save this exporter outside the module,
+replacing both occurrences of `audiobook` with the desired ID. From the
+extracted module run `GOWORK=off go run /path/to/export.go <version> > bundle.json`.
+The package version is set during export because bundle versions may differ
+from release tags.
 
 ```go
 package main
@@ -33,7 +48,7 @@ import (
 
 func main() {
 	b := p.Bundle()
-	if b.Version != "0.1.4" || b.ID != "audiobook" {
+	if b.ID != "audiobook" {
 		panic("unexpected bundle")
 	}
 	b.Version = os.Args[1]
@@ -43,7 +58,7 @@ func main() {
 }
 ```
 
-Run `beamfall-plugin pack --bundle bundle.json --out audiobook.bfp` with
+Run `beamfall-plugin pack --bundle bundle.json --out package.bfp` with
 [Core ca1acb16](https://github.com/beamfall/core/commit/ca1acb16a684ed3e91daa1be68035aeb8df9a2ff)
 and compare its SHA-256 with the release provenance.
 

@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "karaoke",
+      "version": "0.1.18",
+      "artifact_sha256": "877bd6ac46a99d8cac8eee43b6a99e9e601ac8dc9f5cd659d854a352704afc28",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:48Z"
+    },
+    "author_signature": "-26X610KEaE0URUPrF9QoYraRdtxgMwV2p-Iou5tVhWYwow8fRXFR-DzdTKmNeW25b681fPVc7B5cyBJrAM7Cg"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "WL6Zo1PIAYYvThU_RpCjWz4svoUQ7-R70p0hGZKRoV_76KcNpVUVMPcMUq3IdsZFAq1vxnANr8mGtZrOHcKyCA"
+}

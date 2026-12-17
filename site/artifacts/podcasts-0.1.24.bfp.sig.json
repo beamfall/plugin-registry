@@ -1,0 +1,15 @@
+{
+  "author_signed": {
+    "manifest": {
+      "plugin_id": "podcasts",
+      "version": "0.1.24",
+      "artifact_sha256": "41625a3e8e5aa5f1a96a468f60b14879ef65eb4f76e3c4eac67655b2eed6adcf",
+      "author_key_id": "beamfall-author-1",
+      "issued_at": "2026-12-17T13:10:48Z"
+    },
+    "author_signature": "yohgIBljzYJB1Qx0NRXdf6eT2-CJ1rqB5n54GvJdIqUdVlNSVzhrASmuRWbUO4Dskifn0UD99mB8nvFlv3AvDw"
+  },
+  "checks_version": "1",
+  "registry_key_id": "beamfall-registry-1",
+  "registry_countersignature": "cEFR_oFHYwdaX5UMnHB5EdSQBGK4iI_XcDU3nao_K_Al7YUWvz-_017BScvPCLTmrYy4vAEjVUhAEzr5vLddCg"
+}

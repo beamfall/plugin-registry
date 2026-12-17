@@ -48,7 +48,7 @@ function checkRegistry(dir, registry_key_id, x, reviewerKey) {
 
 function checkPackage(dir, entry, registryKey, registryKid, authorKey, authorKid) {
   assert.match(entry.plugin_id,/^[a-z0-9][a-z0-9-]*$/)
-  assert.match(entry.version,/^\d+\.\d+\.\d+$/)
+  assert.match(entry.version,/^\d+\.\d+\.\d+(?:-rc\.[1-9]\d*)?$/)
   assert.equal(entry.delivery_ref, entry.plugin_id+'-'+entry.version+'.bfp')
   const file = dir+'/artifacts/'+entry.delivery_ref
   assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),entry.artifact_sha256)
