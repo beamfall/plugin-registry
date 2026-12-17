@@ -2,11 +2,50 @@
 
 [Official registry](https://registry.beamfall.com/) · [Catalog](https://registry.beamfall.com/catalog-index.v2.json)
 
-The official registry starts empty. Core release builds pin the author and
+The official registry distributes Audiobook. Core release builds pin the author and
 registry public keys. Never bootstrap trust from the download host. The
 reviewer key is bound by the signed catalog policy. The test registry uses
 separate keys under `/sample`. Re-register old Pages test clients at the
 new test URL because the Beamfall registry client rejects redirects.
+
+## Audiobook
+
+On a Core-only release build, open Console → Plugin Store, refresh the official
+catalog and install Audiobook. Restart the server to activate it. Standard
+builds already include Audiobook. The Store package contains the declarative
+bundle only. Compiled Go parsers and importers remain part of the bundled build.
+
+The package version follows the [source tag](https://github.com/beamfall/plugin-audiobook/tags).
+Both v0.1.27 and v0.1.28 declare 0.1.4 internally. To reproduce a package,
+extract the corresponding `evidence/audiobook/<version>/source.tar.gz`
+and run the following exporter from the extracted module using
+`GOWORK=off go run /path/to/export.go <version> > bundle.json`.
+The source digest covers the uncompressed Git archive.
+
+```go
+package main
+
+import (
+	"encoding/json"
+	p "github.com/beamfall/plugin-audiobook"
+	"os"
+)
+
+func main() {
+	b := p.Bundle()
+	if b.Version != "0.1.4" || b.ID != "audiobook" {
+		panic("unexpected bundle")
+	}
+	b.Version = os.Args[1]
+	if err := json.NewEncoder(os.Stdout).Encode(b); err != nil {
+		panic(err)
+	}
+}
+```
+
+Run `beamfall-plugin pack --bundle bundle.json --out audiobook.bfp` with
+[Core ca1acb16](https://github.com/beamfall/core/commit/ca1acb16a684ed3e91daa1be68035aeb8df9a2ff)
+and compare its SHA-256 with the release provenance.
 
 ## Official publication
 
